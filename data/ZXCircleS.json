@@ -2791,6 +2791,12 @@
             "link": "",
             "percent": 100,
             "hz": "- "
+        },
+        {
+            "user": "SebbiGHG",
+            "link": "",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }

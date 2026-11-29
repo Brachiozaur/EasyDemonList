@@ -496,6 +496,12 @@
             "link": "",
             "percent": 100,
             "hz": "- "
+        },
+        {
+            "user": "Nalides",
+            "link": "",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }

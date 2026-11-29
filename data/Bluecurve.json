@@ -319,6 +319,12 @@
             "link": "",
             "percent": 100,
             "hz": 144
+        },
+        {
+            "user": "TIMTIMESHOW",
+            "link": "",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }

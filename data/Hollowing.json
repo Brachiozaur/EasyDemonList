@@ -1373,6 +1373,12 @@
             "link": "",
             "percent": 100,
             "hz": "- "
+        },
+        {
+            "user": "GDRed",
+            "link": "",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }

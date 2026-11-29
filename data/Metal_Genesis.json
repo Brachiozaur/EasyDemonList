@@ -1879,6 +1879,18 @@
             "link": "",
             "percent": 100,
             "hz": "- "
+        },
+        {
+            "user": "GDRed",
+            "link": "",
+            "percent": 100,
+            "hz": 120
+        },
+        {
+            "user": "RubberDuck",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
         }
     ]
 }

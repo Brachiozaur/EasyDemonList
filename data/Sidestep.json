@@ -1885,6 +1885,18 @@
             "link": "",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "MFboy",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
+        },
+        {
+            "user": "Ravenglue",
+            "link": "",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }

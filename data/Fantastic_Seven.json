@@ -2,7 +2,7 @@
     "id": 126784885,
     "name": "Fantastic Seven",
     "author": "Billyg1122",
-    "creators": ["Billyg1122, Tofu211, Acaruso, Particlee, sscyt, Drybones, Goldcraft"],
+    "creators": ["Billyg1122", "Tofu211", "Acaruso", "Particlee", "sscyt", "Drybones", "Goldcraft"],
     "verifier": "Billyg1122",
     "verification": "https://www.youtube.com/watch?v=aCwCaAhU6Lw",
     "percentToQualify": "100",
@@ -46,12 +46,6 @@
         },
         {
             "user": "IlGiammo",
-            "link": "",
-            "percent": 100,
-            "hz": 60
-        },
-        {
-            "user": "Excryst",
             "link": "",
             "percent": 100,
             "hz": 60
@@ -175,6 +169,18 @@
             "link": "",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "Joaco",
+            "link": "",
+            "percent": 100,
+            "hz": 120
+        },
+        {
+            "user": "superuniform",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
         }
     ]
 }

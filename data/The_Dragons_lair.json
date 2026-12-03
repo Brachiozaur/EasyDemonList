@@ -868,6 +868,12 @@
             "link": "",
             "percent": 100,
             "hz": 144
+        },
+        {
+            "user": "24trizzle",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
         }
     ]
 }

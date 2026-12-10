@@ -939,7 +939,7 @@
             "hz": "- "
         },
         {
-            "user": "domkas1212",
+            "user": "domkas",
             "link": "",
             "percent": 100,
             "hz": 120
@@ -1207,6 +1207,12 @@
             "link": "",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "Moxxzy",
+            "link": "https://youtu.be/ZKSsEw5Migc",
+            "percent": 100,
+            "hz": "- "
         }
     ]
 }

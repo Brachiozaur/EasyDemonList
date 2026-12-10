@@ -1413,7 +1413,7 @@
             "hz": "- "
         },
         {
-            "user": "domkas1212",
+            "user": "domkas",
             "link": "",
             "percent": 100,
             "hz": "- "
@@ -1753,6 +1753,24 @@
             "link": "https://youtu.be/RGKiC4K4JLM",
             "percent": 100,
             "hz": "- "
+        },
+        {
+            "user": "POTATOES",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
+        },
+        {
+            "user": "Nalides",
+            "link": "",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "Ptiramissu",
+            "link": "",
+            "percent": 100,
+            "hz": 360
         }
     ]
 }

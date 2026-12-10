@@ -313,6 +313,48 @@
             "link": "",
             "percent": 100,
             "hz": "- "
+        },
+        {
+            "user": "looms",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
+        },
+        {
+            "user": "Sunsetto",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
+        },
+        {
+            "user": "domkas",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
+        },
+        {
+            "user": "Random Geometry Dash Fan Guy",
+            "link": "",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "LemonyWhip",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "K1nit0",
+            "link": "",
+            "percent": 100,
+            "hz": 120
+        },
+        {
+            "user": "ruboid",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
         }
     ]
 }

@@ -543,7 +543,7 @@
             "hz": "- "
         },
         {
-            "user": "domkas1212",
+            "user": "domkas",
             "link": "",
             "percent": 100,
             "hz": "- "
@@ -601,6 +601,12 @@
             "link": "",
             "percent": 100,
             "hz": "- "
+        },
+        {
+            "user": "fentoutxd",
+            "link": "",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }

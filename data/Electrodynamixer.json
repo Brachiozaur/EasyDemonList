@@ -660,7 +660,7 @@
             "hz": "- "
         },
         {
-            "user": "domkas1212",
+            "user": "domkas",
             "link": "",
             "percent": 100,
             "hz": "- "
@@ -766,6 +766,12 @@
             "link": "",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "DIUS3D",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
         }
     ]
 }

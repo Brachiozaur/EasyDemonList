@@ -1391,6 +1391,18 @@
             "link": "",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "g9r",
+            "link": "",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "Nalides",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
         }
     ]
 }

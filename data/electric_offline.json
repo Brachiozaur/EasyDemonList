@@ -664,6 +664,12 @@
             "link": "",
             "percent": 100,
             "hz": "- "
+        },
+        {
+            "user": "g9r",
+            "link": "",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }

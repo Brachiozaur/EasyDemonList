@@ -883,6 +883,30 @@
             "link": "",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "xNadbrodek",
+            "link": "",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "MoulesFrites",
+            "link": "",
+            "percent": 100,
+            "hz": "- "    
+        },
+        {
+            "user": "Neutralise",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
+        },
+        {
+            "user": "Appletun21",
+            "link": "",
+            "percent": 100,
+            "hz": "-"
         }
     ]
 }

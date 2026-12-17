@@ -1387,6 +1387,12 @@
             "link": "",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "AlyssGD",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
         }
     ]
 }

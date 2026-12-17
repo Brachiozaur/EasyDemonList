@@ -1771,6 +1771,48 @@
             "link": "",
             "percent": 100,
             "hz": 360
+        },
+        {
+            "user": "huggies",
+            "link": "https://youtu.be/8_eIXOXknRg",
+            "percent": 100,
+            "hz": "- "
+        },
+        {
+            "user": "masterelf210",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
+        },
+        {
+            "user": "fentoutxd",
+            "link": "",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "SideFog",
+            "link": "https://youtu.be/DFek1NhLPgE",
+            "percent": 100,
+            "hz": "- "
+        },
+        {
+            "user": "Random Geometry Dash Fan Guy",
+            "link": "",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "robin",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
+        },
+        {
+            "user": "Euleloco",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
         }
     ]
 }

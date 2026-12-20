@@ -1693,6 +1693,18 @@
             "link": "",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "KimeVN",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
+        },
+        {
+            "user": "ElPoto96",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
         }
     ]
 }

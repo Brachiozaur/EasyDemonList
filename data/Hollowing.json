@@ -1403,6 +1403,12 @@
             "link": "",
             "percent": 100,
             "hz": "- "
+        },
+        {
+            "user": "RedAlt",
+            "link": "",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }

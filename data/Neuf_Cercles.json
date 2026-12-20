@@ -1261,6 +1261,18 @@
             "link": "",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "KimeVN",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
+        },
+        {
+            "user": "XGreySilverX",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
         }
     ]
 }

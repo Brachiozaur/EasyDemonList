@@ -382,6 +382,12 @@
             "link": "",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "isak",
+            "link": "",
+            "percent": 100,
+            "hz": "- "
         }
     ]
 }
